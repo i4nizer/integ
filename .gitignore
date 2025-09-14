@@ -25,3 +25,6 @@ logs
 
 # Formatting
 .vscode
+
+# Firebase Service Account Key Json
+firebase.json
